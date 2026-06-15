@@ -117,7 +117,7 @@ export default function RoiSimulator({ currentLang, isDarkMode }: RoiSimulatorPr
                         : "border-black/5 hover:border-black/10 hover:bg-neutral-100 text-neutral-700"
                     }`}
                   >
-                    Ekipa kely (mpiasa 5)
+                    Ekipa kelikely (mpiasa 5)
                   </button>
                   <button
                     onClick={() => applyPreset(25, 15, 65)}
@@ -129,7 +129,7 @@ export default function RoiSimulator({ currentLang, isDarkMode }: RoiSimulatorPr
                         : "border-black/5 hover:border-black/10 hover:bg-neutral-100 text-neutral-700"
                     }`}
                   >
-                    Orinasa salany (mpiasa 25)
+                    Orinasa salantsalany (mpiasa 25)
                   </button>
                   <button
                     onClick={() => applyPreset(80, 20, 80)}
@@ -141,7 +141,7 @@ export default function RoiSimulator({ currentLang, isDarkMode }: RoiSimulatorPr
                         : "border-black/5 hover:border-black/10 hover:bg-neutral-100 text-neutral-700"
                     }`}
                   >
-                    Sampana lehibe (mpiasa 80)
+                    Sampan-draharaha lehibe (mpiasa 80)
                   </button>
                 </div>
               </div>
