@@ -1,0 +1,6 @@
+{
+  "name": "raniTRA",
+  "description": "Tranonkala maoderina ho an'ny raniTRA, masoivoho AI manolotra vahaolana ara-tsosialy sy ara-teknolojia ho an'ny fampandrosoana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
